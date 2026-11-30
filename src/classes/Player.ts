@@ -1,6 +1,6 @@
 import { HAND_SIZE } from "@/consts/handSize";
 import type { Activity, Card } from "@/Types/Card";
-import type { RegionName, Site } from "@/Types/Regions";
+import type { RegionName, SiteName } from "@/Types/Regions";
 import type { RoundScores } from "@/Types/Scores";
 import { getRandomCard } from "@/Utils/CardUtils";
 
@@ -17,7 +17,7 @@ export default class Player {
   activitySelectionMade = false;
 
   usedActivities: Activity[] = [];
-  visitedSites: Site[] = [];
+  visitedSites: SiteName[] = [];
   claimedRegions: RegionName[] = [];
 
   get currentRoundScore(): RoundScores {

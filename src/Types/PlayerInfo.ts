@@ -1,5 +1,5 @@
 import type { Activity } from "./Card";
-import type { RegionName, Site } from "./Regions";
+import type { RegionName, SiteName } from "./Regions";
 import type { RoundScores } from "./Scores";
 
 export interface PlayerInfo {
@@ -7,7 +7,7 @@ export interface PlayerInfo {
   totalScore: number;
 
   roundScores: RoundScores[];
-  visitedSites: Site[];
+  visitedSites: SiteName[];
   claimedRegions: RegionName[];
   selectedActivity: Activity | null;
   activitySelectionMade: boolean;

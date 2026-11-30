@@ -1,7 +1,7 @@
-import type { Region, Site } from "@/Types/Regions";
+import type { Region, SiteName } from "@/Types/Regions";
 
 interface SiteMarkerProps {
-  site: Site;
+  site: SiteName;
   visitedSite: boolean;
   inCollection: boolean;
   region: Region;

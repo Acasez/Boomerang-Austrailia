@@ -1,4 +1,4 @@
-import type { RegionName, Site } from "./Regions";
+import type { RegionName, SiteName } from "./Regions";
 
 type CardTraits =
   | { collection: Collection; animal: Animal; activity?: undefined }
@@ -7,7 +7,7 @@ type CardTraits =
 
 export type Card = CardTraits & {
   name: string;
-  site: Site;
+  site: SiteName;
   region: RegionName;
   throwValue: number;
 };

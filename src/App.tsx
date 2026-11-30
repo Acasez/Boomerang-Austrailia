@@ -9,13 +9,13 @@ import { parseServerMessage } from "./Utils/parseServerMessage";
 import PlayedCardDisplay from "./Components/PlayedCardDisplay";
 import Player from "./classes/Player";
 import Header from "./Components/Header";
-import type { Site } from "./Types/Regions";
+import type { SiteName } from "./Types/Regions";
 import GameEndDisplay from "./Components/GameEndDisplay";
 
 function getVisitedSitesForPlayer(
   rows: PlayedCardsRow[],
   playerId: number | null,
-): Site[] {
+): SiteName[] {
   return (
     rows.find((row) => row.player.id === playerId)?.player.visitedSites ?? []
   );
@@ -247,7 +247,9 @@ export default function App() {
   const toggleAlternatePassDirection = () => {
     const ws = wsRef.current;
     if (!ws || ws.readyState !== WebSocket.OPEN) {
-      setGameError("Connect to the game server before changing pass direction.");
+      setGameError(
+        "Connect to the game server before changing pass direction.",
+      );
       return;
     }
 

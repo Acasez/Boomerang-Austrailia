@@ -1,6 +1,6 @@
 export type Region = {
   name: RegionName;
-  sites: Site[];
+  sites: SiteName[];
   color: string;
   claimed: boolean;
 };
@@ -14,7 +14,15 @@ export type RegionName =
   | "Victoria"
   | "Tasmania";
 
-export type Site =
+export type Site = {
+  name: SiteName;
+  adjacentSites: Site[];
+  coast: Coastal;
+};
+
+export type Coastal = "East" | "West" | "Landlocked";
+
+export type SiteName =
   | "A"
   | "B"
   | "C"

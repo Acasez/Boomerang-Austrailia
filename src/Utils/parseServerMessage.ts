@@ -2,7 +2,7 @@ import type { Activity, Card } from "@/Types/Card";
 import { ACTIVITIES } from "@/consts/activities";
 import regions from "@/Data/regions";
 import type { PlayedCardsRow, ServerMessage } from "@/Types/ServerMessage";
-import type { RegionName, Site } from "@/Types/Regions";
+import type { RegionName, SiteName } from "@/Types/Regions";
 import type { RoundScores } from "@/Types/Scores";
 
 const CARD_TRAITS = ["collection", "animal", "activity"] as const;
@@ -39,7 +39,7 @@ function isActivityArray(value: unknown): value is Activity[] {
   return Array.isArray(value) && value.every(isActivity);
 }
 
-function isSiteArray(value: unknown): value is Site[] {
+function isSiteArray(value: unknown): value is SiteName[] {
   return (
     Array.isArray(value) &&
     value.every((site) => typeof site === "string" && SITE_NAMES.has(site))
