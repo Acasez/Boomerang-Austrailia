@@ -6,7 +6,7 @@ To run it, simple run the server with
  
 And the client with
 
-** bun --hot src/index.ts**
+**bun --hot src/index.ts**
  
 Bun will say
 
